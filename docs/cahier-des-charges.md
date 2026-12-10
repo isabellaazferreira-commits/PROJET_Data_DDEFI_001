@@ -12,7 +12,7 @@
 
 ## 1. La question en une phrase
 
-**Pour une centrale solaire, de combien faut-il ajuster le P90 annuel d’un rapport de production pour qu’il soit effectivement dépassé 9 années sur 10 ?**
+**Dans quelle mesure le P90 des rapports de production des centrales photovoltaïques au sol de plus de 5 MWac aux États-Unis reflète-t-il effectivement le risque de sous-performance sur une année d'exploitation complète, et quelles implications son éventuel biais devrait-il avoir sur les décisions de dimensionnement de la dette des projets ?**
 
 | Une décision | Une mesure | Un périmètre | Un responsable |
 |---|---|---|---|
