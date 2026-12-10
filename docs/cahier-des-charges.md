@@ -105,9 +105,9 @@ Nous sommes l'équipe data d'une banque qui finance des centrales solaires aux �
 - **Pourquoi ce track :** 
 - **Centres d'intérêt :** Énergies et décarbonation.
 
-**Ignacio Roco**
+**ROCO Ignacio**
 
 - **Parcours :** Finance d’entreprise
-- **Métier visé :** [À compléter]
-- **Pourquoi ce track :** [À compléter]
-- **Centres d'intérêt :** [À compléter]
+- **Métier visé :** PMO, Supply Chain, ESG
+- **Pourquoi ce track :** Parce que c'etait la route plus logique à suivre selon mes parcours
+- **Centres d'intérêt :** Football, Running, Lecture
