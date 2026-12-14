@@ -102,7 +102,7 @@ Nous sommes l'équipe data d'une banque qui finance des centrales solaires aux �
 
 - **Parcours :** Finance d’entreprise
 - **Métier visé :** Cabinet de conseil, PMO.
-- **Pourquoi ce track :** 
+- **Pourquoi ce track :** Je m'intéresse à l'analyse technico-économique et à l'analyse de données pour la prise de décision dans le cadre de la transition énergétique. 
 - **Centres d'intérêt :** Énergies et décarbonation.
 
 **ROCO Ignacio**
