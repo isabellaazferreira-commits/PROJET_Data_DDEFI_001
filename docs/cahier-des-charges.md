@@ -73,7 +73,7 @@ Nous estimons un P90 à partir de la production réellement observée et vérifi
   - **Jalon 1 :** cadrage, rendu avant le 14/12 pour le bonus (date limite 16/12, 23 h 59).
   - **Jalon 2 :** OLS et calibration, le 29/01.
   - **Février :** modèle champion, traduction en $/MW, interface (localisation, puissance, technologie) et soutenance.
-- **Qui fait quoi :** trois rôles qui tournent à chaque jalon. Données : [Prénom] ; Modèle : Isabella ; Revue : Lukas.
+- **Qui fait quoi :** trois rôles qui tournent à chaque jalon. Données : Ignacio; Modèle : Isabella ; Revue : Lukas.
 
 ---
 
